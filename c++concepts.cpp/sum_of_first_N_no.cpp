@@ -2,7 +2,8 @@
 using namespace std;
 int main()
 {
-    int n7, sum=0;
+    int n
+    , sum=0;
     cout<<"enter n:";
     cin>>n;
     for(int i=1; i<=n; i++)
